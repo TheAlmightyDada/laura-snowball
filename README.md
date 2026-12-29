@@ -18,7 +18,7 @@ Nothing needs installing or building. The site is the files as they are.
 Everything shown on the page in square brackets with a pink highlight and dashed outline:
 
 - Where Laura trained
-- What happens in the first lesson, how long lessons are and where they take place
+- What happens in the first lesson and how long lessons are
 - Laura's email address
 - A real quote from a parent or pupil. The quote on the draft is made up and must not go live.
 - Photographs: Laura coaching (for the arch at the top) and a portrait of Laura
