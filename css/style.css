@@ -94,10 +94,16 @@ section[id] { scroll-margin-top: var(--header-height); }
 }
 
 /* Words still to be filled in by Laura are softly highlighted */
+/* Missing information: pink with a dashed outline so it stands out on the draft */
 .todo {
-  background: rgba(176, 138, 128, 0.16);
-  padding: 0 0.2em;
-  border-radius: 2px;
+  background: #F3DCD5;
+  border: 1px dashed var(--rose);
+  border-radius: 3px;
+  padding: 0 0.3em;
+  color: var(--mauve);
+  font-style: normal;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
 }
 
 .visually-hidden {
@@ -333,6 +339,11 @@ section[id] { scroll-margin-top: var(--header-height); }
   gap: 0.9rem;
   text-align: center;
 }
+.section-intro {
+  max-width: 34rem;
+  font-size: 1.0625rem;
+  color: var(--ink-soft);
+}
 h2 { font-size: clamp(2.125rem, 6.5vw, 3.1rem); }
 
 .offer {
@@ -424,9 +435,28 @@ h2 { font-size: clamp(2.125rem, 6.5vw, 3.1rem); }
   flex-direction: column;
   gap: 0.9rem;
 }
-.body-text {
-  color: var(--ink-soft);
+.details {
+  margin: 0.75rem 0 0;
+  border-top: 1px solid var(--line);
+}
+.details div {
+  display: grid;
+  grid-template-columns: 8.5rem 1fr;
+  gap: 1rem;
+  align-items: baseline;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.details dt {
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--mauve);
+}
+.details dd {
+  margin: 0;
   font-size: 1.0625rem;
+  color: var(--ink-soft);
 }
 
 /* Enquiry */
@@ -508,6 +538,10 @@ h2 { font-size: clamp(2.125rem, 6.5vw, 3.1rem); }
   margin-top: 2rem;
   font-size: 0.95rem;
   color: var(--ink-soft);
+}
+.contact-line a {
+  color: var(--ink);
+  text-underline-offset: 3px;
 }
 .hidden-field {
   position: absolute;

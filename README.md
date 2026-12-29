@@ -15,14 +15,18 @@ Nothing needs installing or building. The site is the files as they are.
 
 ## Still to fill in
 
-Everything shown on the page in square brackets with a soft pink highlight:
+Everything shown on the page in square brackets with a pink highlight and dashed outline:
 
-- Laura's qualification and where she trained
-- Two or three sentences about Laura
-- A quote from a parent or former pupil
-- How a first session works, how long sessions last and where they take place
-- Laura's email address and phone number
+- Where Laura trained
+- What happens in the first lesson, how long lessons are and where they take place
+- Laura's email address
+- A real quote from a parent or pupil. The quote on the draft is made up and must not go live.
 - Photographs: Laura coaching (for the arch at the top) and a portrait of Laura
+
+Also check with Laura:
+
+- The Royal Academy of Dance's public register of teachers lists a Laura Snowball in the UK as an RAD Registered Teacher. The draft says she is one, so confirm that listing is her.
+- The wording of the coaching section and the paragraph about her is a first draft for her to change.
 
 ## Draft photos
 
