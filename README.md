@@ -24,14 +24,14 @@ Everything shown on the page in square brackets with a soft pink highlight:
 - Laura's email address and phone number
 - Photographs: Laura coaching (for the arch at the top) and a portrait of Laura
 
-## Example photos
+## Draft photos
 
-The two photos on the draft are free example photos from Pexels, so we can see how the page looks with real pictures. They are linked from Pexels' own servers rather than saved in this folder. They are not of Laura, so they must be swapped for her own photos before the site goes live:
+Both photos on the draft are stand-ins, so we can see how the page looks with real pictures. Swap both before the site goes live:
 
-- The arch at the top: [teacher and pupil in a white studio](https://www.pexels.com/photo/ballet-teacher-and-a-little-girl-student-7447308/)
-- The round portrait: [woman in a white shirt](https://www.pexels.com/photo/woman-in-white-button-up-shirt-9385076/)
+- The arch at the top is a free example photo from Pexels, linked from Pexels' own servers rather than saved in this folder: [teacher and pupil in a white studio](https://www.pexels.com/photo/ballet-teacher-and-a-little-girl-student-7447308/). It is not of Laura.
+- The round portrait is `images/laura.jpg`, a photo Laura sent for the draft. Replace it with the photo she chooses for the live site.
 
-To swap them, put Laura's photos in a new `images` folder and change the two `img` lines in `index.html` to point at them.
+To swap a photo, put the new one in the `images` folder and change the matching `img` line in `index.html` to point at it.
 
 ## Test copy on GitHub Pages
 
@@ -44,3 +44,4 @@ While the site is being drafted, the GitHub Pages link is the test copy to share
 3. In Netlify, open Forms, find the form called "enquiry" and set up an email notification to Laura's address.
 4. Add Laura's domain in Netlify's domain settings.
 5. Send a test enquiry to check it arrives.
+6. Make this GitHub repository private. Netlify can still publish from a private repository. The GitHub Pages test copy will switch off, and old versions of the files (including the draft photos) will no longer be visible to anyone else.
