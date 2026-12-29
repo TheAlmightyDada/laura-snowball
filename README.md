@@ -22,7 +22,16 @@ Everything shown on the page in square brackets with a soft pink highlight:
 - A quote from a parent or former pupil
 - How a first session works, how long sessions last and where they take place
 - Laura's email address and phone number
-- Photographs: Laura coaching at the barre (for the arch at the top) and a portrait of Laura
+- Photographs: Laura coaching (for the arch at the top) and a portrait of Laura
+
+## Example photos
+
+The two photos on the draft are free example photos from Pexels, so we can see how the page looks with real pictures. They are linked from Pexels' own servers rather than saved in this folder. They are not of Laura, so they must be swapped for her own photos before the site goes live:
+
+- The arch at the top: [teacher and pupil in a white studio](https://www.pexels.com/photo/ballet-teacher-and-a-little-girl-student-7447308/)
+- The round portrait: [woman in a white shirt](https://www.pexels.com/photo/woman-in-white-button-up-shirt-9385076/)
+
+To swap them, put Laura's photos in a new `images` folder and change the two `img` lines in `index.html` to point at them.
 
 ## Test copy on GitHub Pages
 
