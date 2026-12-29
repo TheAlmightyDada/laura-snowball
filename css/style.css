@@ -542,6 +542,7 @@ h2 { font-size: clamp(2.125rem, 6.5vw, 3.1rem); }
 .contact-line a {
   color: var(--ink);
   text-underline-offset: 3px;
+  white-space: nowrap;
 }
 .hidden-field {
   position: absolute;
