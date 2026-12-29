@@ -37,6 +37,12 @@ Both photos on the draft are stand-ins, so we can see how the page looks with re
 
 To swap a photo, put the new one in the `images` folder and change the matching `img` line in `index.html` to point at it.
 
+## Design preview
+
+The `preview` folder is a separate copy of the page for trying design changes without touching the page Laura sees. It uses the same wording, photos and fonts, plus `preview/preview.css`, which holds only the design changes. It opens at the same link with `/preview/` on the end.
+
+If a change is wanted on the real page, copy it from `preview/preview.css` into `css/style.css`. If the wording on the main page changes while the preview is in use, make the same change in `preview/index.html`.
+
 ## Test copy on GitHub Pages
 
 While the site is being drafted, the GitHub Pages link is the test copy to share with Laura. The enquiry form does not send from the test copy: it shows a message saying it is a preview instead.

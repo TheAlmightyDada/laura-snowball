@@ -1,0 +1,115 @@
+/*
+  Design preview: a less flat version of the page.
+  This file only holds the changes from css/style.css, so the main page
+  (the one Laura sees) is not affected. To keep a change, copy it into
+  css/style.css.
+*/
+
+:root {
+  --band: #EFE4DC;
+  --shadow: 0 2px 6px rgba(43, 38, 34, 0.05), 0 22px 44px -26px rgba(43, 38, 34, 0.34);
+}
+
+/* Header: a soft shadow so it sits above the page when scrolling */
+.site-header {
+  border-bottom: 0;
+  box-shadow: 0 1px 0 var(--line), 0 12px 28px -22px rgba(43, 38, 34, 0.4);
+}
+
+/* Buttons: a slight lift */
+.button { box-shadow: 0 12px 24px -14px rgba(43, 38, 34, 0.6); }
+
+/* Photos: layered over a blush shape with a soft shadow, instead of the double line */
+.arch-frame {
+  border: 0;
+  outline: 0;
+  box-shadow: 18px 18px 0 0 var(--rose-light), var(--shadow);
+}
+.portrait {
+  border: 0;
+  outline: 0;
+  box-shadow: 12px 12px 0 0 var(--rose-light), var(--shadow);
+}
+
+/* Coaching: a soft colour band, with the three points as raised cards */
+#coaching {
+  margin-top: 4.5rem;
+  padding: 4.5rem 0;
+  background: var(--band);
+}
+#coaching .offer {
+  display: grid;
+  gap: 1rem;
+  border: 0;
+}
+#coaching .offer li {
+  padding: 1.75rem 1.5rem;
+  border: 0;
+  background: var(--paper);
+  box-shadow: var(--shadow);
+}
+
+/* Quote: a dark band with light text */
+.quote {
+  margin-top: 4.5rem;
+  padding: 4.5rem 0;
+  background: var(--ink);
+}
+.quote blockquote {
+  padding: 0;
+  border: 0;
+}
+.quote blockquote p { color: var(--cream); }
+.quote footer { color: var(--rose-line); }
+
+/* Enquiry: a soft colour band, with the form on a raised card */
+#enquire {
+  margin-top: 4.5rem;
+  padding: 4.5rem 0;
+  background: var(--band);
+}
+.enquire-frame {
+  margin: 0 auto;
+  border: 0;
+  outline: 1px solid var(--rose-line);
+  outline-offset: -12px;
+  background: var(--paper);
+  box-shadow: var(--shadow);
+}
+.enquire-frame .field input,
+.enquire-frame .field textarea { background: var(--cream); }
+
+/* Footer sits straight under the enquiry band */
+.site-footer {
+  margin-top: 0;
+  border-top: 0;
+}
+
+@media (min-width: 820px) {
+  .arch-frame { box-shadow: 24px 24px 0 0 var(--rose-light), var(--shadow); }
+  .portrait { box-shadow: 16px 16px 0 0 var(--rose-light), var(--shadow); }
+  #coaching { margin-top: 6rem; padding: 6rem 0; }
+  #coaching .offer { gap: 1.5rem; }
+  #coaching .offer li { padding: 2.25rem 2rem; }
+  .quote { margin-top: 6rem; padding: 6rem 0; }
+  #enquire { margin-top: 6rem; padding: 6rem 0; }
+  .enquire-frame { padding: 3.5rem 3rem; }
+  .site-footer { margin-top: 0; }
+}
+
+/* Small label so it's clear this is the preview copy */
+.preview-tag {
+  position: fixed;
+  left: 12px;
+  bottom: 12px;
+  z-index: 20;
+  padding: 0.4rem 0.75rem;
+  background: var(--ink);
+  color: var(--cream);
+  font-family: var(--sans);
+  font-size: 0.6875rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  pointer-events: none;
+  opacity: 0.85;
+}
