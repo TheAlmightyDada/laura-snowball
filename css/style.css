@@ -296,8 +296,8 @@ section[id] { scroll-margin-top: var(--header-height); }
 .credentials { margin-top: 3.5rem; }
 .cred-inner {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  padding: 2rem 0;
+  grid-template-columns: repeat(3, 1fr);
+  padding: 1.75rem 0;
   border-top: 3px double var(--rose-line);
   border-bottom: 3px double var(--rose-line);
   text-align: center;
@@ -305,21 +305,23 @@ section[id] { scroll-margin-top: var(--header-height); }
 .cred {
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  gap: 0.45rem;
-  padding: 0 1rem;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0 0.5rem;
 }
 .cred + .cred { border-left: 1px solid var(--line); }
 .cred-figure {
   font-family: var(--serif);
-  font-size: 2.75rem;
+  font-size: 2.4rem;
   font-weight: 500;
   line-height: 1;
 }
-.cred-figure-text {
-  font-size: 1.35rem;
-  font-style: italic;
-  line-height: 1.25;
+.cred .label {
+  font-size: 0.6875rem;
+  letter-spacing: 0.16em;
+  line-height: 1.5;
+  max-width: 12em;
 }
 
 /* Sections */
@@ -577,6 +579,9 @@ h2 { font-size: clamp(2.125rem, 6.5vw, 3.1rem); }
 
   .credentials { margin-top: 4.5rem; }
   .cred-inner { padding: 2.25rem 0; }
+  .cred { padding: 0 1.5rem; }
+  .cred-figure { font-size: 3rem; }
+  .cred .label { font-size: 0.75rem; letter-spacing: 0.22em; max-width: none; }
 
   .section { padding-top: 6rem; }
   .offer {
